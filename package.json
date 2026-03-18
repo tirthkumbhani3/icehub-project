@@ -1,0 +1,20 @@
+{
+  "name": "icehub-project",
+  "version": "1.0.0",
+  "description": "Fullstack React + Express + MongoDB project (local). - Backend: ./backend - Frontend: ./frontend ## Quick start 1. Start MongoDB locally (default URI: mongodb://127.0.0.1:27017/icehub) 2. Backend:    - cd backend    - npm install    - npm run seed    - npm run dev 3. Frontend:    - cd frontend    - npm install    - npm start",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3"
+  }
+}
